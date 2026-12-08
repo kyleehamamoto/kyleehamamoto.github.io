@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Kylee Hamamoto: from Honolulu, studying at Yale, currently in San Francisco.">
+<title>Kylee Hamamoto</title>
+<style>
+/* Layout: one simple reading column; pages linked by a plain horizontal nav. */
+:root {
+  --bg: #FFFFFF;
+  --ink: #111111;
+  --muted: #6A6A6A;
+  --rule: #E4E4E4;
+  --font: "Times New Roman", Times, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0B0B0B; --ink: #EDEDED; --muted: #9A9A9A; --rule: #262626; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #0B0B0B; --ink: #EDEDED; --muted: #9A9A9A; --rule: #262626; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.1875rem;
+  line-height: 1.25;
+  -webkit-font-smoothing: antialiased;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 640px; margin: 0 auto; padding-block: 5rem 4rem; display: grid; gap: 3rem; }
+a { color: var(--ink); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; text-shadow: 0.45px 0 0 currentColor, -0.45px 0 0 currentColor; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+p { margin: 0; }
+
+.row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; }
+.label { color: var(--muted); font-size: 0.95rem; }
+.body { display: grid; gap: 1rem; max-width: 60ch; }
+
+h1 { font-size: 1.75rem; font-weight: 700; margin: 0 0 0.75rem; }
+.lead { font-size: inherit; line-height: inherit; text-wrap: pretty; }
+
+.project strong { font-weight: 700; }
+
+.table { display: grid; gap: 0; }
+.table { gap: 1rem; }
+.table .item { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.15rem; }
+.table .name { font-weight: 700; }
+.table .role { grid-column: 1 / -1; color: var(--muted); }
+.table .role a { color: var(--muted); }
+.table .sub { display: block; margin-top: 0.5rem; }
+
+.elsewhere { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+.elsewhere > span:first-child { margin-right: -0.95rem; }
+
+@media (max-width: 640px) {
+  main { padding-block: 3rem 2.5rem; gap: 2.25rem; }
+}
+
+.pages { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+.pages [aria-current="page"] { text-decoration: none; color: var(--muted); }
+.back { color: var(--muted); }
+.page-title { font-size: 1.75rem; font-weight: 700; margin: 0; }
+
+:root { --link: #0000FF; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --link: #7A8CFF; } }
+:root[data-theme="dark"] { --link: #7A8CFF; }
+.pages a { color: var(--link); }
+</style>
+</head>
+<body>
+
+<main>
+  <section class="row">
+    <div class="body">
+      <h1>Hi, I'm Kylee</h1>
+      <p class="lead">I'm interested in how we can make minds more curious, rooms more generous, and strangers less strange.</p>
+      <p>I was born and raised in Honolulu, Hawaii, where I grew up speaking English, Japanese, and Korean. I study Computer Science &amp; Economics and Philosophy at Yale University, and I’m currently in San Francisco on a gap semester working in tech and hosting fun events. In my free time, I enjoy DJing, making music, surfing (when I'm near water), and running!</p>
+      <nav class="pages" aria-label="Pages">
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="music.html">Music</a>
+        <a href="writing.html">Writing</a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="row" aria-label="Contact">
+    <div class="body">
+      <p>Say hi! <a href="mailto:kylee.hamamoto@yale.edu">kylee.hamamoto@yale.edu</a></p>
+      <nav class="elsewhere" aria-label="Find me here">
+        <span>Find me here too!</span>
+        <a href="https://www.linkedin.com/in/kyleehamamoto" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/kyleehamamoto" target="_blank" rel="noopener">X</a>
+        <a href="https://substack.com/@kyhama" target="_blank" rel="noopener">Substack</a>
+        <a href="https://www.instagram.com/ky.hama" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+
+</body>
+</html>
